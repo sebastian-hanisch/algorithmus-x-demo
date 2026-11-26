@@ -1,7 +1,6 @@
 # Algorithmus X und Dancing Links: jedes Ding genau einmal – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-algorithmus-x-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-algorithmus-x-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“, der Einstieg in diese Reihe. Die weiteren Demos setzen an je einer Stelle derselben Suche an, zum Beispiel an der Wahl des Items ([item-wahl-demo](https://github.com/sebastian-hanisch/item-wahl-demo)) oder am Modell ([ueberdeckung-modellieren-demo](https://github.com/sebastian-hanisch/ueberdeckung-modellieren-demo)).
 
