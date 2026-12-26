@@ -492,16 +492,7 @@ with st.expander("📐 Mathematische Formulierung"):
     # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
-**Modell.** Gegeben: Items $I = P \cup S$ (primär, sekundär) und Optionen $O_1, \dots, O_m \subseteq I$, jede mit mindestens
-einem primären Item. Gesucht: alle Auswahlen $T \subseteq \{1, \dots, m\}$ mit
-
-| Symbol | Bedeutung |
-|---|---|
-| $I, P, S$ | alle, die primären und die sekundären Items |
-| $O_o$ | Item-Menge der Option $o$ |
-| $T$ | gewählte Optionen |
-| $C, A$ | zugedeckte Items und noch wählbare Optionen eines Zustands |
-| $L_i$ | Liste des Items $i$ in einem Zustand |
+**Modell.** Gesucht: alle Auswahlen $T \subseteq \{1, \dots, m\}$ mit
 """
     )
     st.markdown(r"$$\left|\{o \in T : i \in O_o\}\right| = 1 \quad \text{für alle } i \in P$$")
@@ -553,10 +544,11 @@ Sicherung an zählenden Listen geprüft, Zeile und Wahl nicht; die bisher kürze
 | Länge sichern / zurückschreiben | – | – | 4 / 3 | 3 / 2 |
 
 **Literatur.** D. E. Knuth, „Dancing Links“, 2000, [arXiv:cs/0011047](https://arxiv.org/abs/cs/0011047) (Algorithmus X, die
-verketteten Listen, Wahl der kürzesten Spalte). Die Idee des Zurücknehmens stammt laut Knuth von Hitotumatu und Noshita (1979;
-Original nicht gelesen). Heutige Fassung mit Items und Optionen: Knuth, TAOCP, Vorabheft zu Dancing Links (2019; nicht am
-Druck geprüft). Die Idee der Sparse Sets für diese Suche: Knuths „Dancing Cells“ (Vorabheft 7a; nicht eingesehen, nicht
-nachgebaut).
+verketteten Listen, Wahl der kürzesten Spalte). Die Idee des Zurücknehmens schreibt Knuth dort Hitotumatu und Noshita
+(1979) zu. Heutige Fassung mit Items und Optionen: Knuth, TAOCP, Vorabheft 5C „Dancing Links“ (Fassung vom September 2019).
+Die Idee der Sparse Sets für diese Suche: Knuth, TAOCP, Vorabheft 7A, Abschnitt „Dancing Cells“ (Fassung vom Dezember 2024;
+den Namen hat nach Knuth Christine Solnon vorgeschlagen). Die Sparse Sets dieser Demo sind eine eigene Fassung, nicht sein
+Programm.
 """
     )
 

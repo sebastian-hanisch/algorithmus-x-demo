@@ -1,7 +1,7 @@
 """Gegner 2 der Dancing Links: Sparse Sets, je Item ein Feld seiner Optionen mit gültiger Länge (nur Standardbibliothek).
 
-Die Idee, Algorithmus X bzw. C so zu führen, nennt Knuth „Dancing Cells“ (Vorabheft 7a, nicht eingesehen); diese Fassung ist
-eine eigene, nicht sein Programm.
+Die Idee, Algorithmus X bzw. C so zu führen, beschreibt Knuth unter dem Namen „Dancing Cells“ (Vorabheft 7A); diese Fassung
+ist eine eigene, nicht sein Programm.
 Löschen = mit dem letzten gültigen Eintrag tauschen und die Länge um 1 senken. Zurücknehmen = gemerkte Längen zurückschreiben.
 Gesichert wird je Verzweigung mit mindestens zwei Optionen einmal die Länge jedes aktiven Items; vor der zweiten und jeder
 weiteren Option wird zurückgeschrieben. Nach der letzten Option stellt die Elternebene wieder her, erzwungene Züge kosten

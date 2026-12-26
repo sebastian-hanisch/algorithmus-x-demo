@@ -34,7 +34,7 @@ Formeln und die Zählung der Aushängungen stehen im Expander „📐 Mathematis
 | Gegenprobe in Experiment 1 | alle 128 Teilmengen (Handmatrix) bzw. alle Auswahlen mit je einer Legung pro Teil (2×4: 768, 3×5: 3 072) |
 | Dancing Links | dieselbe Suche; je Item eine doppelt verkettete Liste. Ein ausgehängter Eintrag behält seine Verweise und wird allein daraus wieder eingehängt |
 | Mengen, inkrementell | dieselbe Suche; je Item eine Menge, die entfernte Menge wird aufbewahrt, nicht kopiert |
-| Sparse Sets | dieselbe Suche; je Item ein Feld mit gültiger Länge, Löschen durch Tauschen mit dem letzten, Zurücknehmen durch zurückgeschriebene Längen. Gesichert wird nur bei Verzweigungen (mindestens zwei Optionen). Eigene Fassung der Idee, die Knuth „Dancing Cells“ nennt (Vorabheft 7a, nicht eingesehen); sein Programm ist nicht nachgebaut |
+| Sparse Sets | dieselbe Suche; je Item ein Feld mit gültiger Länge, Löschen durch Tauschen mit dem letzten, Zurücknehmen durch zurückgeschriebene Längen. Gesichert wird nur bei Verzweigungen (mindestens zwei Optionen). Eigene Fassung der Idee, die Knuth im Vorabheft 7A (Fassung vom Dezember 2024) als „Dancing Cells“ behandelt, ein Name, den nach Knuth Christine Solnon vorgeschlagen hat; sein Programm ist nicht nachgebaut |
 | Zwei Zählmodelle für Speicherzugriffe | Modell A: jede gelesene oder geschriebene Zelle zählt 1; Modell B: je Datensatz und Elementarschritt zählt Lesen bzw. Schreiben 1. Die Konstanten stehen im 📐-Expander; in Modell A sind die Schritte an Eintrag, Kopf, Tausch und Sicherung an zählenden Listen gegen die Funktionen geprüft, Zeile und Wahl von Hand gezählt (die bisher kürzeste Länge gilt als gemerkt). Mengen sind nicht modelliert |
 
 **Schwere Läufe sind vorgerechnet** (`axu_tabellen.json`, Erzeuger `tools/axu_make_tables.py` mit `--check`) und in der App so gekennzeichnet: die Leiter für 9 und 10 Damen und das 3×20, die Zähler für 5×12 und 6×10 (die für 4×15 liegen zur Prüfung dabei, die App rechnet sie auf Klick), der Abbruch bei zeilenweiser Nummerierung, die Domino-Untersuchung, die Verteilungen in Experiment 4 und die Fassungen am 3×20. Alle Werte sind ganzzahlige Zählungen, ohne Zeiten.
@@ -121,7 +121,7 @@ Algorithmus X zählt Mengen von Optionen. Beim 2×4 und beim 3×5 meldet er **4 
 ### Gegenproben gegen veröffentlichte Zahlen
 
 * Dominopflasterungen 2×2, 4×4, 6×6: 2, 36, 6 728 (OEIS A004003); n Damen für n = 1 bis 11 (OEIS A000170).
-* Pentomino 3×20: 2 Pflasterungen bis auf Symmetrie, 8 insgesamt (Knuth, TAOCP, Vorabheft zu Dancing Links, 2019; nicht am Druck geprüft).
+* Pentomino 3×20: 2 Pflasterungen bis auf Symmetrie, 8 insgesamt (Knuth, TAOCP, Vorabheft 5C zu Dancing Links, Fassung vom September 2019: 8 Lösungen, 2 mit dem V-Teil in fester Lage).
 * Knuth 2000, n Damen mit seiner „Orgelpfeifen“-Folge (Reihen und Spalten abwechselnd von der Mitte aus): **die Knotenzahlen samt Wurzel stimmen** (13, 93, 1 049 und 211 716 für n = 4, 6, 8, 12). Seine **Update-Zahlen** werden nicht erreicht: Ohne die vier Eckdiagonalen zählt diese Fassung 181, 1 471, 16 488 und 3 554 759 statt 183, 1 497, 16 680 und 3 594 752; mit ihnen 195, 1 548, 16 968 und 3 601 634. Die Ursache ist offen.
 
 ## Ehrliche Grenzen
